@@ -1,7 +1,7 @@
 Welcome to the itmo-hackaton-SAST wiki!
 
 Статистика:
-*
+
 
 SASTы:
 * [Сергей](https://github.com/n-n-novikov/itmo-hackaton-SAST/wiki/thevals)
