@@ -1,0 +1,1 @@
+![amogus](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.tenor.com%2FObM4hADsY94AAAAd%2Fhfd-amogus.gif&f=1&nofb=1&ipt=a9d8a1321189e6bb0d4487eac51ed44733566c423d2db1bde1b1a5386243a7ce&ipo=images)
