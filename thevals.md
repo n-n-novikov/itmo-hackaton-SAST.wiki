@@ -27,19 +27,19 @@ semgrep scan --config=/path/to/configs/ /path/to/sources/
 ```yaml
 rules:
 - id: название-правила
- message: >-
- Сообщение для вывода
- в случае если правило сработало
- languages:
-	 - python
-	 - cpp
+message: >-
+Сообщение для вывода
+в случае если правило сработало
+languages:
+    - python
+    - cpp
 	#и т.д.
- pattern: $X == $Y #или
- patterns: #чтобы правило сработало только если сработают ВСЕ паттерны
+pattern: $X == $Y #или
+patterns: #чтобы правило сработало только если сработают ВСЕ паттерны
 	 # pattern-inside: паттерны ниже работают только на то, что находится внутри этого
 	 #например:
-	 - pattern-inside: boto3.client(host="...")
-	 - pattern-regex: \\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}
+    - pattern-inside: boto3.client(host="...")
+    - pattern-regex: \\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}
 	  #сработает если в ... будет ip адрес
 
 ```
