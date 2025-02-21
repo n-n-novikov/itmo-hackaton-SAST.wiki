@@ -34,7 +34,7 @@ docker volume create --name sonarqube_extensions
 ```
 Запуск контейнера
 ```
-docker run --name sonarqube-custom -p 9000:9000 sonarqube
+docker run -d --name sonarqube-custom -p 9000:9000 sonarqube
 ```
 С вольюмами
 ```
