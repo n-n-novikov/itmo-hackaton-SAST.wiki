@@ -33,14 +33,14 @@ message: >-
 languages:
     - python
     - cpp
-	#и т.д.
+    #и т.д.
 pattern: $X == $Y #или
 patterns: #чтобы правило сработало только если сработают ВСЕ паттерны
-	 # pattern-inside: паттерны ниже работают только на то, что находится внутри этого
-	 #например:
+    # pattern-inside: паттерны ниже работают только на то, что находится внутри этого
+    #например:
     - pattern-inside: boto3.client(host="...")
     - pattern-regex: \\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}
-	  #сработает если в ... будет ip адрес
+    #сработает если в ... будет ip адрес
 
 ```
 
@@ -90,7 +90,7 @@ codeql database analyze --format=<формат> --output=out.<формат>
 
 В VS Code можно установить расширение Sarif Viewer которое это всё выдает, но для написания конечной тулзы наверное проще будет всё таки использовать csv 
 
-![image.png](attachment:46ec1db0-9b49-49ab-9930-614efefb763f:image.png)
+![img](https://mirage-pyjama-613.notion.site/image/attachment%3A46ec1db0-9b49-49ab-9930-614efefb763f%3Aimage.png?table=block&id=19f15f4e-a344-809f-9781-d8b0133255b1&spaceId=be3d006a-7a85-467c-965e-3bd4eab0e6cb&width=2000&userId=&cache=v2)
 
 Сложный синтаксис для написания своих правил, но при этом позволяет проводить  более глубокий анализ 
 
